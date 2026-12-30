@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@utility text-outline {
+    -webkit-text-stroke: 1px var(--color-sky-600);
+}
+
+@font-face {
+    font-family: "Gastilo";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url("./fonts/gastilo.ttf") format("truetype");
+}
+
+@theme {
+    --font-gastilo: "Gastilo", sans-serif;
+}
+
+.halo {
+    --halo-color: var(--color-cyan-700);
+
+    @apply border-4
+    border-[color-mix(in_oklab,var(--halo-color)_80%,transparent)]
+    shadow-[0_0_35px_10px_color-mix(in_oklab,var(--halo-color)_35%,transparent)];
+}
+
+.section-title {
+    @apply text-5xl
+    text-center
+    font-bold font-gastilo
+    text-cyan-950  text-outline
+    text-shadow-lg/50 text-shadow-sky-600
+}
