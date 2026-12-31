@@ -23,7 +23,7 @@ export function Card({
 		"inline-block rounded-xs border-2 border-cyan-500 border-b-cyan-300 bg-cyan-950 px-2 py-1 text-sm text-cyan-50 transition-colors hover:border-cyan-400 hover:bg-cyan-900";
 
 	return (
-		<div className="relative h-85 w-full w-max-100 p-4 rounded-2xl bg-blue-950 halo">
+		<div className="relative h-95 md:h-85 w-full w-max-100 p-4 rounded-2xl bg-blue-950 halo">
 			<div className="h-60 w-full">
 				<img
 					className="w-31 h-31 float-right ml-3 mb-5 rounded-xl outline-3 outline-gray-900"

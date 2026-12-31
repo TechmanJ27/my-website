@@ -11,11 +11,11 @@ function App() {
   return (
     <>
       <section id="top-box" className="flex flex-wrap items-center justify-center">
-        <div className="flex h-100 w-2/3 m-10 mt-12 rounded-[14px] bg-blue-950 halo">
-          <img src={mikuDragon} alt="miku dragon" className="h-80 w-80 object-cover self-center ml-10 rounded-md halo" />
-          <div className="p-4 m-4 ml-10 justify-between w-42%">
+        <div className="flex flex-col md:flex-row min-h-100 w-full lg:w-2/3 my-12 p-6 md:p-10 gap-6 md:gap-10 rounded-[14px] bg-blue-950 halo">
+          <img src={mikuDragon} alt="miku dragon" className="size-50 md:size-80 object-cover self-center rounded-md halo shrink-0" />
+          <div className="w-full p-4 lg:border">
             <h1 className="section-title">About Me</h1>
-            <ul className="mt-3 ml-5.5 text-xl list-['⋅☆⋅_'] text-sky-600 text-shadow-cyan-900 text-shadow-md marker:text-sky-700 marker:text-shadow-sm marker:text-shadow-sky-500">
+            <ul className="mt-3 ml-6 text-xl list-['⋅☆⋅_'] text-sky-600 text-shadow-cyan-900 text-shadow-md marker:text-sky-700 marker:text-shadow-sm marker:text-shadow-sky-500 space-y-2">
               <li>Teen dev trying to turn a passion into a career</li>
               <li>Proficient in Rust & Typescript</li>
               <li>Experience programming in Java, C, C++, C#, & Python</li>
