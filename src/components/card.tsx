@@ -40,7 +40,7 @@ export function Card({
 				/>
 			</div>
 
-			<div className="flex gap-2 flex-nowrap">
+			<div className="flex gap-2 md:flex-nowrap max-md:flex-wrap">
 				<a
 					className={buttonClasses}
 					href={repo}

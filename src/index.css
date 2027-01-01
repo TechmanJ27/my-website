@@ -616,6 +616,11 @@
       background-color: var(--color-cyan-900);
     }
   }
+  @media (width < 48rem) {
+    .max-md\:flex-wrap {
+      flex-wrap: wrap;
+    }
+  }
   @media (width >= 48rem) {
     .md\:size-80 {
       width: calc(var(--spacing) * 80);
@@ -632,6 +637,9 @@
     }
     .md\:flex-row {
       flex-direction: row;
+    }
+    .md\:flex-nowrap {
+      flex-wrap: nowrap;
     }
     .md\:gap-10 {
       gap: calc(var(--spacing) * 10);
