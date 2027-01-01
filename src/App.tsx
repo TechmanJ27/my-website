@@ -13,7 +13,7 @@ function App() {
       <section id="top-box" className="flex flex-wrap items-center justify-center">
         <div className="flex flex-col md:flex-row min-h-100 w-full lg:w-2/3 my-12 p-6 md:p-10 gap-6 md:gap-10 rounded-[14px] bg-blue-950 halo">
           <img src={mikuDragon} alt="miku dragon" className="size-50 md:size-80 object-cover self-center rounded-md halo shrink-0" />
-          <div className="w-full p-4 lg:border">
+          <div className="w-full p-4">
             <h1 className="section-title">About Me</h1>
             <ul className="mt-3 ml-6 text-xl list-['⋅☆⋅_'] text-sky-600 text-shadow-cyan-900 text-shadow-md marker:text-sky-700 marker:text-shadow-sm marker:text-shadow-sky-500 space-y-2">
               <li>Teen dev trying to turn a passion into a career</li>
