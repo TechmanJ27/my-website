@@ -38,7 +38,7 @@ export function Card({
 				</p>
 			</div>
 
-			<div className="mt-5 flex flex-wrap gap-2">
+			<div className="mt-15 lg:mt-5 flex flex-wrap gap-2">
 				<a
 					className={buttonClasses}
 					href={repo}
