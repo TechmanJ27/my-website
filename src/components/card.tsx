@@ -20,7 +20,7 @@ export function Card({
 	linkTitle,
 }: CardProps) {
 	const buttonClasses =
-		"whitespace-nowrap shrink-0 inline-block rounded-xs border-2 border-cyan-500 border-b-cyan-300 bg-cyan-950 px-2 py-1 text-sm text-cyan-50 transition-colors hover:border-cyan-400 hover:bg-cyan-900";
+		"whitespace-nowrap shrink-0 inline-block rounded-xs border-2 border-cyan-500 border-b-cyan-300 bg-cyan-950 px-2 py-1 text-sm md:text-md lg:text-lg text-cyan-50 transition-colors hover:border-cyan-400 hover:bg-cyan-900";
 
 	return (
 		<div className="relative flex flex-col justify-between min-h-85 w-full p-4 rounded-2xl bg-blue-950 halo">
@@ -40,7 +40,7 @@ export function Card({
 				/>
 			</div>
 
-			<div className="mt-5 flex gap-2 flex-nowrap">
+			<div className="flex gap-2 flex-nowrap">
 				<a
 					className={buttonClasses}
 					href={repo}
