@@ -29,7 +29,7 @@ function App() {
           <h1 className="section-title">My Projects</h1>
         </FadeIn>
         <div className="my-10"></div>
-        <FadeIn className="grid grid-cols-1 md:grid-cols-3 gap-8 mx-10">
+        <FadeIn className="grid grid-cols-1 md:grid-cols-[repeat(auto-fit,minmax(26rem,1fr))] gap-8 mx-10">
           <Card
             title="Sillybilly"
             description="The SillyBilly Discord bot, originally developed for the UES Discord Server to expand upon Goober Bot, is an action bot with many interesting, unique commands, many of them suggested by users."

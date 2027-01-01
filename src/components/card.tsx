@@ -20,25 +20,27 @@ export function Card({
 	linkTitle,
 }: CardProps) {
 	const buttonClasses =
-		"inline-block rounded-xs border-2 border-cyan-500 border-b-cyan-300 bg-cyan-950 px-2 py-1 text-sm text-cyan-50 transition-colors hover:border-cyan-400 hover:bg-cyan-900";
+		"whitespace-nowrap shrink-0 inline-block rounded-xs border-2 border-cyan-500 border-b-cyan-300 bg-cyan-950 px-2 py-1 text-sm text-cyan-50 transition-colors hover:border-cyan-400 hover:bg-cyan-900";
 
 	return (
-		<div className="relative h-95 md:h-85 w-full w-max-100 p-4 rounded-2xl bg-blue-950 halo">
-			<div className="h-60 w-full">
+		<div className="relative flex flex-col justify-between min-h-85 w-full p-4 rounded-2xl bg-blue-950 halo">
+			<div className="flex items-start justify-between gap-4 w-full">
+				<div className="flex-1 min-w-0">
+					<h3 className="text-cyan-200 text-shadow-cyan-100 text-shadow-md text-4xl mb-5">
+						{title}
+					</h3>
+					<p className="text-sm text-white text-shadow-black text-shadow-sm">
+						{description}
+					</p>
+				</div>
 				<img
-					className="w-31 h-31 float-right ml-3 mb-5 rounded-xl outline-3 outline-gray-900"
+					className="w-[30%] min-w-24 max-w-56 aspect-square object-cover shrink-0 rounded-xl outline-3 outline-gray-900"
 					src={image}
 					alt={`${title} image`}
 				/>
-				<h3 className="text-cyan-200 text-shadow-cyan-100 text-shadow-md text-4xl mb-5">
-					{title}
-				</h3>
-				<p className="text-sm text-white text-shadow-black text-shadow-sm">
-					{description}
-				</p>
 			</div>
 
-			<div className="mt-15 lg:mt-5 flex flex-wrap gap-2">
+			<div className="mt-5 flex gap-2 flex-nowrap">
 				<a
 					className={buttonClasses}
 					href={repo}
